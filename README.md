@@ -1,23 +1,35 @@
-# elara - Application de Livraison de Repas
-## Description
+# Cooltchop - Application de Livraison de Repas 
 
-**elara** est une application mobile de livraison de repas moderne et intuitive, conçue pour connecter les utilisateurs aux meilleurs restaurants de leur ville. Développée avec Flutter, elle offre une expérience utilisateur fluide et performante sur iOS et Android.
+Application Flutter de livraison de repas développée avec 
+
+## Fonctionnalités
+
+-  Parcourir les restaurants
+-  Parcourir les plats
+-  Ajouter au panier
+-  Gestion de profil
+-  Design responsive
+
+## Installation
+```bash
+# Cloner le projet
+git clone https://github.com/USERNAME/elara-mobile.git
+cd elara-mobile
+
+# Installer les dépendances
+flutter pub get
+
+# Lancer l'application
+flutter run -d chrome
+```
 
 ## Technologies utilisées
 
-- **Flutter** - Framework UI cross-platform
-- **Dart** - Langage de programmation
-- **Material Design 3** - Système de design moderne
-- **State Management** - Gestion d'état native
+- Flutter
+- Dart
+- Material Design
 
-## Architecture
+## Auteurs
 
-Le projet suit une architecture modulaire et maintenable :
-
-```
-lib/
-├── constants/       # Couleurs, thèmes, constantes
-├── models/          # Modèles de données
-├── screens/         # Écrans de l'application
-├── widgets/         # Composants réutilisables
-└── main.dart        # Point d'entrée
+- Karimi khaoula
+  - Amoura kenza
